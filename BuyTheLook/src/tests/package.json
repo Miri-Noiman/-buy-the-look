@@ -1,0 +1,22 @@
+{
+  "name": "buy-the-look-recommendation-task",
+  "version": "1.0.0",
+  "description": "Backend home assignment for BuyTheLook - AI Recommendation Engine",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "node tests/recommendation.test.js"
+  },
+  "keywords": [
+    "backend",
+    "node",
+    "recommendation",
+    "ai",
+    "llm"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
